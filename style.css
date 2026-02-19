@@ -1,0 +1,350 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background-color: #363333;
+    color: #e0e0e0;
+}
+
+header {
+    background-color: #a01b1b;
+    padding: 20px 50px;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative; /* Needed for positioning context */
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-title {
+    margin-left: -100px; /* Pulls the title to the left */
+    line-height: 0;
+}
+
+.header-title h1 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.header-title h2 {
+    font-size: 1rem;
+    margin: 0;
+    font-weight: 400;
+    margin-top: -5px;
+}
+
+.header-phone {
+    height: 300px;           /* Set a fixed height */
+    width: auto;             /* Maintain aspect ratio */
+    margin-bottom: -19%;   /* Pull the phone down */
+    margin-left: -45%;       /* Reduced negative margin to move phone right */
+    position: relative;      /* Position relative to its normal place */
+    transform: rotate(-5deg);
+    z-index: 10;
+}
+
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.social-link {
+    background-color: #333;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-align: center;
+    display: flex; /* Add flexbox for alignment */
+    align-items: center; /* Vertically align icon and text */
+    gap: 8px; /* Add space between icon and text */
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #444;
+}
+
+.social-icon {
+    height: 16px; /* Set a fixed height for the icon */
+    width: auto;
+}
+
+.main-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section h3 {
+    color: whitesmoke;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #555;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#sobre {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile-pic-sobre {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.sobre-texto p {
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+.projects-grid, .other-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #2a2828;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.project-card h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.project-icon {
+    margin-bottom: 10px;
+}
+
+.project-icon-img {
+    height: 48px;
+    width: auto;
+}
+
+.project-icon svg {
+    color: #a01b1b;
+}
+
+.brief-description {
+    font-size: 0.9rem;
+    color: #ccc;
+    min-height: 40px;
+}
+
+.project-tags {
+    margin-bottom: 20px;
+}
+
+.project-tags span {
+    background-color: #555;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.project-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.github-button, .video-button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.github-button {
+    background-color: #a01b1b;
+    color: white;
+    border-color: #a01b1b;
+}
+
+.video-button {
+    background-color: white;
+    color: #a01b1b;
+    border-color: #a01b1b;
+}
+
+.video-button span {
+    line-height: 1;
+}
+
+.github-button:hover, .video-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.github-button:hover {
+    background-color: #7d1616;
+    border-color: #7d1616;
+}
+
+.video-button:hover {
+    background-color: #f0f0f0;
+}
+
+.section-description {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.other-project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #2a2828;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.other-project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.other-project-info h4 {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+}
+
+.other-project-info p {
+    margin: 0;
+    color: #ccc;
+    font-size: 0.9rem;
+    min-height: 30px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 100; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Content (image) */
+.modal-content {
+  display: block;
+  width: auto;
+  max-width: 90%;
+  max-height: 80vh;
+}
+
+/* The Close Button */
+.close-image, .close-video {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close-image:hover, .close-image:focus, .close-video:hover, .close-video:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.video-container {
+    width: 90%;
+    max-width: 854px;
+    background: #000;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+    .header-container, #sobre {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .header-left, .header-right {
+        flex-direction: column;
+    }
+
+    .header-title {
+        margin-left: 0;
+    }
+
+    .header-phone {
+       display: none;
+    }
+
+    .project-buttons {
+        flex-direction: column;
+    }
+
+    .video-container {
+        width: 95%;
+    }
+}
